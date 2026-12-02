@@ -2342,7 +2342,7 @@ __metadata:
     jest: "npm:^30.0.5"
     jest-config-ibm-cloud-cognitive: "npm:^1.63.0-rc.0"
     jest-environment-jsdom: "npm:^30.0.5"
-    namor: "npm:^1.1.2"
+    namor: "npm:^3.0.0"
     npm-run-all2: "npm:^8.0.0"
     prop-types: "npm:^15.8.1"
     react: "npm:^19.1.0"
@@ -12661,6 +12661,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"crypto-extra@npm:1.0.1":
+  version: 1.0.1
+  resolution: "crypto-extra@npm:1.0.1"
+  checksum: 10/b351426414c9bf9600fb1c5e8fbdef93d12d4afb1a43d7d898267dbbdc2cb58b8c21e05b642cf51197ef8696061fd4570c97c38fc2a8ef9a1e308589ba2729f2
+  languageName: node
+  linkType: hard
+
 "cspell-config-lib@npm:10.0.1":
   version: 10.0.1
   resolution: "cspell-config-lib@npm:10.0.1"
@@ -20944,10 +20951,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"namor@npm:^1.1.2":
-  version: 1.1.3
-  resolution: "namor@npm:1.1.3"
-  checksum: 10/2816cee210358874d2ed462f1f3439bb151fc1564af70a613a2ea46ed5d82e9861980598c446e79ddda54dc909e2c0038ca9ba6ec341c8879dc6db9e292cd288
+"namor@npm:^3.0.0":
+  version: 3.0.3
+  resolution: "namor@npm:3.0.3"
+  dependencies:
+    crypto-extra: "npm:1.0.1"
+  checksum: 10/0e8857f5f9a388247d790c863a7be5ae5afec441792d8da33fa9ef6ca19e80499d9e0adad465f8e8ae29110105fcbed8e3a91c107c4643fe055c4ac217e0bdcd
   languageName: node
   linkType: hard
 

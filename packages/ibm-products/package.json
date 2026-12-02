@@ -90,7 +90,7 @@
     "jest": "^30.0.5",
     "jest-config-ibm-cloud-cognitive": "^1.63.0-rc.0",
     "jest-environment-jsdom": "^30.0.5",
-    "namor": "^1.1.2",
+    "namor": "^3.0.0",
     "npm-run-all2": "^8.0.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",

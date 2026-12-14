@@ -1,4 +1,11 @@
-## `@carbon/ibm-products-web-components@0.53.0-rc.0`
+## `@carbon/ibm-products-web-components@0.54.0-rc.0`
+### Housekeeping :house:
+- chore: restore versions after failed publish
+- build(deps): update to Carbon 11 compatible versions to latest (#10059)
+- chore(code-connect): migrate WC user-avatar, side-panel, page-header, tearsheet components to template API- #10035 (#10037)
+- chore(code-connect): migrate UserAvatar (react) and edit-in-place (WC) components to template API (#10035)
+
+## `@carbon/ibm-products-web-components@0.53.0`
 ### Housekeeping :house:
 - chore: update to use v11 motion tokens (#10038)
 - chore(code-connect): migrate five components to template API (#10024)

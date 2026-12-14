@@ -93,11 +93,9 @@ test.describe('ProductiveCard @avt', () => {
     expect(await menuButton.getAttribute('aria-expanded')).toBe('false');
     await expect(page).toHaveNoACViolations('ProductiveCard @menu-closed');
 
-    // Reopen the menu via keyboard
-    await page.keyboard.press('Tab');
-    expect(
-      await menuButton.evaluate((btn) => document.activeElement === btn)
-    ).toBe(true);
+    // Focus returns to the menu button after closing (the button is focused on
+    // click in recent Carbon versions), so reopen the menu via keyboard
+    await expect(menuButton).toBeFocused();
 
     await page.keyboard.press('Enter');
     await expect(menu).toBeVisible();

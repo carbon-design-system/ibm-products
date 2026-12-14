@@ -1,4 +1,15 @@
-## `@carbon/ibm-products@2.104.0-rc.0`
+## `@carbon/ibm-products@2.105.0-rc.0`
+### Bug fixes :bug:
+- fix: add missing ExpressiveCard props (#10045) (#10055)
+
+### Housekeeping :house:
+- chore: restore versions after failed publish
+- build(deps): update to Carbon 11 compatible versions to latest (#10059)
+- chore(code-connect): migrate Guidebanner, InterstitialScreen, NotificationPanel, PageHeader components to template API (#10031)
+- chore(code-connect): migrate (react) Sidepanel, TagSet, Tearsheet components to template API (#10027)
+- chore(code-connect): migrate UserAvatar (react) and edit-in-place (WC) components to template API (#10035)
+
+## `@carbon/ibm-products@2.104.0`
 ### Features :rocket:
 - feat(TagSet): deprecate TagSet in favour of TagOverflow (#9998)
 

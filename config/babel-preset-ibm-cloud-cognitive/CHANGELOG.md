@@ -1,3 +1,7 @@
+## `@babel-preset-ibm-cloud-cognitive@0.63.0-rc.0`
+### Housekeeping :house:
+- chore: restore versions after failed publish
+
 ## `@babel-preset-ibm-cloud-cognitive@0.61.0`
 ### Housekeeping :house:
 - docs(changelog): update for v2.102.0-rc.0 (#10003)

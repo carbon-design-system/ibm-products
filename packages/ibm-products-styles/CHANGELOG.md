@@ -1,4 +1,12 @@
-## `@carbon/ibm-products-styles@2.100.0-rc.0`
+## `@carbon/ibm-products-styles@2.101.0-rc.0`
+### Bug fixes :bug:
+- fix: extra scroll when header collapse with a tabbar (#10070)
+
+### Housekeeping :house:
+- chore: restore versions after failed publish
+- build(deps): update to Carbon 11 compatible versions to latest (#10059)
+
+## `@carbon/ibm-products-styles@2.100.0`
 ### Bug fixes :bug:
 - fix(styles): prevent Cascade animation keyframe conflicts (#10025)
 

@@ -181,6 +181,8 @@ $transform-start: translate3d(0, calc(min(95vh, 500px)), 0);
   // Header
   // ──────────────────────────────────────────────────────────────
   .#{$block-class__next}__header {
+    --#{$block-class__next}-header-padding-inline: #{$spacing-07};
+
     display: flex;
     flex-wrap: wrap;
     align-content: space-between;
@@ -189,7 +191,7 @@ $transform-start: translate3d(0, calc(min(95vh, 500px)), 0);
     max-block-size: 50vh;
     padding-block-end: 0;
     padding-block-start: $spacing-06;
-    padding-inline: $spacing-07;
+    padding-inline: var(--#{$block-class__next}-header-padding-inline);
 
     > * {
       flex-basis: 100%;
@@ -205,7 +207,7 @@ $transform-start: translate3d(0, calc(min(95vh, 500px)), 0);
     }
 
     @include breakpoint-down(md) {
-      padding-inline: $spacing-05;
+      --#{$block-class__next}-header-padding-inline: #{$spacing-05};
     }
   }
   .#{$carbon-prefix}--modal-container--sm .#{$carbon-prefix}--modal-header {
@@ -441,16 +443,23 @@ $transform-start: translate3d(0, calc(min(95vh, 500px)), 0);
       // padding-block-end: $spacing-04;
     }
 
-    // Divider line above navigation bar
+    // Divider line above navigation bar. Spans the full header width: the
+    // navigation bar is `$spacing-04` narrower than the header content box
+    // (see max-inline-size), and the header padding is added on both sides.
     .#{$block-class__next}__navigation-bar::before {
       position: absolute;
       z-index: 1;
       background: $border-subtle-01;
       block-size: 1px;
       content: '';
-      inline-size: calc(100% + $spacing-11);
+      inline-size: calc(
+        100% + #{$spacing-04} + 2 *
+          var(--#{$block-class__next}-header-padding-inline)
+      );
       inset-block-start: 0;
-      inset-inline-start: -$spacing-07;
+      inset-inline-start: calc(
+        -1 * var(--#{$block-class__next}-header-padding-inline)
+      );
       pointer-events: none;
     }
   }
@@ -756,7 +765,7 @@ $transform-start: translate3d(0, calc(min(95vh, 500px)), 0);
   }
 
   .#{$block-class__next}__header {
-    padding-inline: $spacing-05;
+    --#{$block-class__next}-header-padding-inline: #{$spacing-05};
   }
   .#{$block-class__next}__header.#{$block-class__next}__header-collapsed {
     .#{$block-class__next}__header-actions {

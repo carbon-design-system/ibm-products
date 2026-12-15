@@ -23,6 +23,6 @@
   },
   "resolutions": {
     "http-cache-semantics": "^4.3.0",
-    "undici": "^7.30.1"
+    "undici": "^7.30.4"
   }
 }

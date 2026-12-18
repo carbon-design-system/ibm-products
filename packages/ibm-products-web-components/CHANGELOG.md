@@ -1,4 +1,4 @@
-## `@carbon/ibm-products-web-components@0.54.0-rc.0`
+## `@carbon/ibm-products-web-components@0.54.0`
 ### Housekeeping :house:
 - chore: restore versions after failed publish
 - build(deps): update to Carbon 11 compatible versions to latest (#10059)

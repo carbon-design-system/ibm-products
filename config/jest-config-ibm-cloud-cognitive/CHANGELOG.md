@@ -1,4 +1,4 @@
-## `@jest-config-ibm-cloud-cognitive@1.64.0-rc.0`
+## `@jest-config-ibm-cloud-cognitive@1.64.0`
 ### Housekeeping :house:
 - chore: restore versions after failed publish
 

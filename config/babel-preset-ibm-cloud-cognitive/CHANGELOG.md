@@ -1,4 +1,4 @@
-## `@babel-preset-ibm-cloud-cognitive@0.63.0-rc.0`
+## `@babel-preset-ibm-cloud-cognitive@0.63.0`
 ### Housekeeping :house:
 - chore: restore versions after failed publish
 

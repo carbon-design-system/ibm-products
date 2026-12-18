@@ -1,4 +1,4 @@
-## `@carbon/ibm-products-styles@2.101.0-rc.0`
+## `@carbon/ibm-products-styles@2.101.0`
 ### Bug fixes :bug:
 - fix: extra scroll when header collapse with a tabbar (#10070)
 

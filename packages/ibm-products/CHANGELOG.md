@@ -1,4 +1,4 @@
-## `@carbon/ibm-products@2.105.0-rc.0`
+## `@carbon/ibm-products@2.105.0`
 ### Bug fixes :bug:
 - fix: add missing ExpressiveCard props (#10045) (#10055)
 

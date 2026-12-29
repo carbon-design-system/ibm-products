@@ -8,7 +8,7 @@
  */
 
 import { LitElement, html } from 'lit';
-import { property, query, state } from 'lit/decorators.js';
+import { property, query, queryAll, state } from 'lit/decorators.js';
 import { prefix, carbonPrefix } from '../../globals/settings';
 import HostListener from '@carbon/web-components/es/globals/decorators/host-listener.js';
 import HostListenerMixin from '@carbon/web-components/es/globals/mixins/host-listener.js';
@@ -100,6 +100,30 @@ class CDSSidePanel extends HostListenerMixin(LitElement) {
   @query('clabs-resizer-handle')
   private _resizerHandle?: HTMLElement;
 
+  @query(`.${blockClass}__navigation-back-button`)
+  private _backButton?: HTMLElement;
+
+  @query(`.${blockClass}__close-button`)
+  private _closeButton?: HTMLElement;
+
+  @query('slot[name="above-title"]')
+  private _aboveTitleSlot?: HTMLSlotElement;
+
+  @query('slot[name="below-title"]')
+  private _belowTitleSlot?: HTMLSlotElement;
+
+  @query('slot[name="action-toolbar"]')
+  private _actionToolbarSlot?: HTMLSlotElement;
+
+  @query('slot:not([name])')
+  private _defaultSlot?: HTMLSlotElement;
+
+  @query('slot[name="actions"]')
+  private _actionsSlot?: HTMLSlotElement;
+
+  @queryAll('#nav-back-button, #close-button')
+  private _iconButtons!: NodeListOf<HTMLElement>;
+
   @state()
   _doAnimateTitle = true;
 
@@ -152,18 +176,14 @@ class CDSSidePanel extends HostListenerMixin(LitElement) {
 
     // Add back button if present (shadow DOM)
     if (this.currentStep > 0) {
-      const backButton = this.shadowRoot?.querySelector<HTMLElement>(
-        `.${blockClass}__navigation-back-button`
-      );
+      const backButton = this._backButton;
       if (backButton) {
         elements.push(backButton);
       }
     }
 
     // Add tabbable elements from above-title slot (light DOM - breadcrumbs, etc.)
-    const aboveTitleSlot = this.shadowRoot?.querySelector<HTMLSlotElement>(
-      'slot[name="above-title"]'
-    );
+    const aboveTitleSlot = this._aboveTitleSlot;
     if (aboveTitleSlot) {
       const aboveTitleElements = aboveTitleSlot
         .assignedElements({ flatten: true })
@@ -174,17 +194,13 @@ class CDSSidePanel extends HostListenerMixin(LitElement) {
     }
 
     // Add label text if present (shadow DOM)
-    const labelText = this.shadowRoot?.querySelector<HTMLElement>(
-      `.${blockClass}__label-text`
-    );
+    const labelText = this._label;
     if (labelText) {
       elements.push(labelText);
     }
 
     // Add title if present (shadow DOM)
-    const titleText = this.shadowRoot?.querySelector<HTMLElement>(
-      `.${blockClass}__title-text`
-    );
+    const titleText = this._title;
     if (titleText) {
       elements.push(titleText);
     }
@@ -199,26 +215,20 @@ class CDSSidePanel extends HostListenerMixin(LitElement) {
 
     // Add close button if not hidden (shadow DOM)
     if (!this.hideCloseButton) {
-      const closeButton = this.shadowRoot?.querySelector<HTMLElement>(
-        `.${blockClass}__close-button`
-      );
+      const closeButton = this._closeButton;
       if (closeButton) {
         elements.push(closeButton);
       }
     }
 
     // Add subtitle if present (shadow DOM)
-    const subtitleText = this.shadowRoot?.querySelector<HTMLElement>(
-      `.${blockClass}__subtitle-text`
-    );
+    const subtitleText = this._subtitle;
     if (subtitleText && !subtitleText.hidden) {
       elements.push(subtitleText);
     }
 
     // Add tabbable elements from below-title slot (light DOM)
-    const belowTitleSlot = this.shadowRoot?.querySelector<HTMLSlotElement>(
-      'slot[name="below-title"]'
-    );
+    const belowTitleSlot = this._belowTitleSlot;
     if (belowTitleSlot) {
       const belowTitleElements = belowTitleSlot
         .assignedElements({ flatten: true })
@@ -229,9 +239,7 @@ class CDSSidePanel extends HostListenerMixin(LitElement) {
     }
 
     // Add action toolbar elements (light DOM)
-    const actionToolbarSlot = this.shadowRoot?.querySelector<HTMLSlotElement>(
-      'slot[name="action-toolbar"]'
-    );
+    const actionToolbarSlot = this._actionToolbarSlot;
     if (actionToolbarSlot) {
       const actionToolbarElements = actionToolbarSlot
         .assignedElements({ flatten: true })
@@ -244,8 +252,7 @@ class CDSSidePanel extends HostListenerMixin(LitElement) {
     }
 
     // Add body content tabbable elements (light DOM - default slot)
-    const defaultSlot =
-      this.shadowRoot?.querySelector<HTMLSlotElement>('slot:not([name])');
+    const defaultSlot = this._defaultSlot;
     if (defaultSlot) {
       const bodyElements = defaultSlot
         .assignedElements({ flatten: true })
@@ -256,9 +263,7 @@ class CDSSidePanel extends HostListenerMixin(LitElement) {
     }
 
     // Add action buttons (light DOM)
-    const actionsSlot = this.shadowRoot?.querySelector<HTMLSlotElement>(
-      'slot[name="actions"]'
-    );
+    const actionsSlot = this._actionsSlot;
     if (actionsSlot) {
       const actionElements = actionsSlot
         .assignedElements({ flatten: true })
@@ -449,9 +454,7 @@ class CDSSidePanel extends HostListenerMixin(LitElement) {
 
   private _checkUpdateIconButtonSizes = () => {
     const slug = this.querySelector(`${prefix}-slug`);
-    const otherButtons = this?.shadowRoot?.querySelectorAll(
-      '#nav-back-button, #close-button'
-    );
+    const otherButtons = this._iconButtons;
 
     let iconButtonSize = 'sm';
 

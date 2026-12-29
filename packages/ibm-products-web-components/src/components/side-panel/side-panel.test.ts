@@ -286,7 +286,9 @@ describe('c4p-side-panel', () => {
         label-text="${defaultProps.label}"
         ?open=${defaultProps.open}
         placement=${defaultProps.placement}
-        ?prevent-close-on-click-outside=${defaultProps.preventCloseOnClickOutside}
+        ?prevent-close-on-click-outside=${
+          defaultProps.preventCloseOnClickOutside
+        }
         selector-page-content=${defaultProps.selectorPageContent}
         size=${defaultProps.size}
         ?slide-in=${defaultProps.slideIn}
@@ -308,6 +310,47 @@ describe('c4p-side-panel', () => {
     // expect the detail object of eventNavigateBack method
     const { detail } = await eventNavigateBack;
     expect(detail).toBeDefined();
+  });
+
+  it('should keep the focus order current when header buttons change', async () => {
+    const sidePanel = (await fixture(
+      template(
+        defaultProps,
+        html`<div slot="above-title"><button>Before title</button></div>
+          <div><button>Body action</button></div>
+          <button slot="actions">Done</button>`
+      )
+    )) as CDSSidePanel;
+    await sidePanel.updateComplete;
+
+    const aboveTitle = sidePanel.querySelector(
+      'div[slot="above-title"] button'
+    );
+    const bodyAction = sidePanel.querySelector('div:not([slot]) button');
+    const done = sidePanel.querySelector('button[slot="actions"]');
+    const close = sidePanel.shadowRoot?.querySelector(
+      `.${blockClass}__close-button`
+    );
+    expect(close).not.toBeNull();
+    const initial = sidePanel['getFocusable']();
+    expect(initial.first).toBe(aboveTitle);
+    expect(initial.last).toBe(done);
+    expect(initial.all).toContain(close);
+    expect(initial.all).toContain(bodyAction);
+
+    sidePanel.currentStep = 1;
+    sidePanel.hideCloseButton = true;
+    await sidePanel.updateComplete;
+    const back = sidePanel.shadowRoot?.querySelector(
+      `.${blockClass}__navigation-back-button`
+    );
+    expect(back).not.toBeNull();
+    const updated = sidePanel['getFocusable']();
+    expect(updated.first).toBe(back);
+    expect(updated.last).toBe(done);
+    expect(updated.all).toContain(aboveTitle);
+    expect(updated.all).toContain(bodyAction);
+    expect(updated.all).not.toContain(close);
   });
 
   it('should render subtitle text', async () => {

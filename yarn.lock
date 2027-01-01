@@ -2080,23 +2080,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/charts-react@npm:^1.27.27":
-  version: 1.27.27
-  resolution: "@carbon/charts-react@npm:1.27.27"
+"@carbon/charts-react@npm:^1.27.28":
+  version: 1.27.28
+  resolution: "@carbon/charts-react@npm:1.27.28"
   dependencies:
-    "@carbon/charts": "npm:1.27.27"
+    "@carbon/charts": "npm:1.27.28"
     "@carbon/icons-react": "npm:^11.64.0"
     "@ibm/telemetry-js": "npm:^1.9.1"
   peerDependencies:
     react: ^16.8.6 || ^17.0.1 || ^18.2.0 || ^19.0.0
     react-dom: ^16.8.6 || ^17.0.1 || ^18.2.0 || ^19.0.0
-  checksum: 10/750aedec69e029b1590e7335e7dcda87e60017c1a2ae0eae656d4d13141dc5566b6dc17d2a41753cd0410cf3c270d71c29de54aba91f56a0c95f03a9e9a3caf4
+  checksum: 10/e0be189c62da8b21c596b8078576ab152e99f9dcf8eca3b6796ad56cb995358cd5fd2157018df4a82f41acfac314aa5517e32e4d25b48860c08f82530c2a8f1c
   languageName: node
   linkType: hard
 
-"@carbon/charts@npm:1.27.27":
-  version: 1.27.27
-  resolution: "@carbon/charts@npm:1.27.27"
+"@carbon/charts@npm:1.27.28":
+  version: 1.27.28
+  resolution: "@carbon/charts@npm:1.27.28"
   dependencies:
     "@carbon/colors": "npm:^11.37.0"
     "@carbon/utils-position": "npm:^1.3.0"
@@ -2107,12 +2107,12 @@ __metadata:
     d3-cloud: "npm:^1.2.7"
     d3-sankey: "npm:^0.12.3"
     date-fns: "npm:^4.1.0"
-    dompurify: "npm:^3.4.16"
+    dompurify: "npm:^3.5.1"
     html-to-image: "npm:1.11.11"
     lodash-es: "npm:^4.18.0"
     topojson-client: "npm:^3.1.0"
     tslib: "npm:^2.8.1"
-  checksum: 10/c456946253da8ad204c4c44be6c5e433d62de5a0ef12059edd1d4a0a9c2368058096acffe5466eb049370345024670ede6edd94414e80cbb1a0be73bfae77b61
+  checksum: 10/e9665f49113787d0dbf1a44edccfb803d6923905ba86b37a5e4f7b474d26d8bbc44ed7bc101bf428c1639dc5541b44919d0b1fbfcc89af595ceaddad2ff368b4
   languageName: node
   linkType: hard
 
@@ -2143,12 +2143,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/colors@npm:^11.62.0":
-  version: 11.62.0
-  resolution: "@carbon/colors@npm:11.62.0"
+"@carbon/colors@npm:^11.64.0":
+  version: 11.64.0
+  resolution: "@carbon/colors@npm:11.64.0"
   dependencies:
     "@ibm/telemetry-js": "npm:^1.5.0"
-  checksum: 10/429d52808f3bbc96e1c93905c94971a43f84519ac138da99405a9d66ae6ea7cf6f5953da2164edf0faf4d57d05707bc082b131b12cac3deea3dacf98fe2e5f80
+  checksum: 10/595fc40417a6edead5cef3c0ae944cfe94f1140e22b21745011adce9ed4907e687b7a7ae608eacb9c86ac058f744062a7d9593fb803f72c877a3c5460f025b64
   languageName: node
   linkType: hard
 
@@ -2190,13 +2190,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/grid@npm:^11.66.0":
-  version: 11.66.0
-  resolution: "@carbon/grid@npm:11.66.0"
+"@carbon/grid@npm:^11.68.0":
+  version: 11.68.0
+  resolution: "@carbon/grid@npm:11.68.0"
   dependencies:
-    "@carbon/layout": "npm:^11.63.0"
+    "@carbon/layout": "npm:^11.65.0"
     "@ibm/telemetry-js": "npm:^1.5.0"
-  checksum: 10/250964397aec2ac6cb3e2db38833f9654027251e70fff87783b792f3b88ba4a191ef8c7f431739139263500872a452d28177c88e1d89b27e11d9411d33a5fc8d
+  checksum: 10/70a389ca3b99da47d15d832e3634c8eb89e68f87768cd245c5563c1f23a0ece50c7f881bf16a5df574d6cdd1267ff33fd4c28d81c9306bba8d9d00af7f4ea6f2
   languageName: node
   linkType: hard
 
@@ -2216,11 +2216,11 @@ __metadata:
     sass: "npm:^1.93.2"
     yargs: "npm:^18.0.0"
   peerDependencies:
-    "@carbon/grid": ^11.66.0
-    "@carbon/layout": ^11.63.0
-    "@carbon/motion": ^11.57.0
-    "@carbon/themes": ^11.86.0
-    "@carbon/type": ^11.71.0
+    "@carbon/grid": ^11.68.0
+    "@carbon/layout": ^11.65.0
+    "@carbon/motion": ^11.59.0
+    "@carbon/themes": ^11.88.0
+    "@carbon/type": ^11.73.0
   languageName: unknown
   linkType: soft
 
@@ -2246,13 +2246,13 @@ __metadata:
     "@carbon-labs/wc-resizer": "npm:^0.5.0"
     "@carbon/ibm-products-styles": "npm:^2.101.0"
     "@carbon/ibm-products-utilities": "workspace:*"
-    "@carbon/icon-helpers": "npm:^10.85.0"
-    "@carbon/icons": "npm:^11.92.0"
-    "@carbon/layout": "npm:^11.63.0"
-    "@carbon/motion": "npm:^11.57.0"
-    "@carbon/styles": "npm:^1.120.0"
-    "@carbon/utilities": "npm:0.30.0"
-    "@carbon/web-components": "npm:2.68.0"
+    "@carbon/icon-helpers": "npm:^10.87.0"
+    "@carbon/icons": "npm:^11.94.0"
+    "@carbon/layout": "npm:^11.65.0"
+    "@carbon/motion": "npm:^11.59.0"
+    "@carbon/styles": "npm:^1.122.0"
+    "@carbon/utilities": "npm:0.32.0"
+    "@carbon/web-components": "npm:2.70.0"
     "@figma/code-connect": "npm:1.5.3"
     "@ibm/telemetry-js": "npm:^1.10.2"
     "@ibm/telemetry-js-config-generator": "npm:^2.1.0"
@@ -2308,14 +2308,14 @@ __metadata:
     "@babel/preset-typescript": "npm:^7.26.0"
     "@babel/runtime": "npm:^7.26.10"
     "@carbon-labs/react-resizer": "npm:^0.25.0"
-    "@carbon/charts-react": "npm:^1.27.27"
+    "@carbon/charts-react": "npm:^1.27.28"
     "@carbon/feature-flags": "npm:^1.12.0"
     "@carbon/ibm-products-styles": "npm:^2.101.0"
     "@carbon/ibm-products-utilities": "workspace:*"
-    "@carbon/styles": "npm:^1.120.0"
+    "@carbon/styles": "npm:^1.122.0"
     "@carbon/telemetry": "npm:^0.1.0"
-    "@carbon/utilities": "npm:0.30.0"
-    "@carbon/utilities-react": "npm:0.33.0"
+    "@carbon/utilities": "npm:0.32.0"
+    "@carbon/utilities-react": "npm:0.35.0"
     "@dnd-kit/core": "npm:^6.3.1"
     "@dnd-kit/modifiers": "npm:^9.0.0"
     "@dnd-kit/sortable": "npm:^10.0.0"
@@ -2359,12 +2359,12 @@ __metadata:
     vite: "npm:^7.0.0"
     yargs: "npm:^18.0.0"
   peerDependencies:
-    "@carbon/grid": ^11.66.0
-    "@carbon/layout": ^11.63.0
-    "@carbon/motion": ^11.57.0
-    "@carbon/react": ^1.121.0
-    "@carbon/themes": ^11.86.0
-    "@carbon/type": ^11.71.0
+    "@carbon/grid": ^11.68.0
+    "@carbon/layout": ^11.65.0
+    "@carbon/motion": ^11.59.0
+    "@carbon/react": ^1.123.0
+    "@carbon/themes": ^11.88.0
+    "@carbon/type": ^11.73.0
     react: ^16.8.6 || ^17.0.1 || ^18.2.0 || ^19.0.0
     react-dom: ^16.8.6 || ^17.0.1 || ^18.2.0 || ^19.0.0
     react-is: ^16.13.1 || ^17.0.2 || ^18.3.1 || ^19.0.0
@@ -2389,12 +2389,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/icon-helpers@npm:^10.85.0":
-  version: 10.85.0
-  resolution: "@carbon/icon-helpers@npm:10.85.0"
+"@carbon/icon-helpers@npm:^10.87.0":
+  version: 10.87.0
+  resolution: "@carbon/icon-helpers@npm:10.87.0"
   dependencies:
     "@ibm/telemetry-js": "npm:^1.5.0"
-  checksum: 10/15fca3f6b855eaa2efbf959e1e6cb423dcd707a386e71260dbd068854fc2f606456132628bdef775d0f15dbcbbca9da9b4cf25e5b6d228d4b0622a731e49f3eb
+  checksum: 10/34be86bccea9195cb07aa953d3a92cae046921e922f1d87418ddba5ceab92d89a6fdc8d2ac2e1bd85c2d21aa3b64d01f468c0c27faaba94509bfdeaca225eeab
   languageName: node
   linkType: hard
 
@@ -2411,16 +2411,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/icons-react@npm:^11.92.0":
-  version: 11.92.0
-  resolution: "@carbon/icons-react@npm:11.92.0"
+"@carbon/icons-react@npm:^11.94.0":
+  version: 11.94.0
+  resolution: "@carbon/icons-react@npm:11.94.0"
   dependencies:
-    "@carbon/icon-helpers": "npm:^10.85.0"
+    "@carbon/icon-helpers": "npm:^10.87.0"
     "@ibm/telemetry-js": "npm:^1.5.0"
     prop-types: "npm:^15.8.1"
   peerDependencies:
     react: ">=16"
-  checksum: 10/bc3812225dfcaa5b4d6a2a27ca3704dd8f5aef2d9c5108ce291226e5636a2e860ce5367f37ded88306252bb25aec4b165f0383966168fe50d61e887a776e00d2
+  checksum: 10/06a793d49d9397aa123ef0520601612d28a4276322106fa9b71d35ac8a36586280c079776f0a2f77dcecfa56d09c4a98ac1cc17208abd5a289691fb67402d7a3
   languageName: node
   linkType: hard
 
@@ -2433,12 +2433,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/icons@npm:^11.92.0":
-  version: 11.92.0
-  resolution: "@carbon/icons@npm:11.92.0"
+"@carbon/icons@npm:^11.94.0":
+  version: 11.94.0
+  resolution: "@carbon/icons@npm:11.94.0"
   dependencies:
     "@ibm/telemetry-js": "npm:^1.5.0"
-  checksum: 10/52711e58b16cb1f2dfdd7a48ea331934c8ea2bdcad526d2bf358cddadcac8cd269ecc1ee3293dbf419c9fc501268abeea7bade1808dc42c6a9c5bda05d86d508
+  checksum: 10/89643162ed5b875dadda5c1b19b4829bca522185831e13ac4773064539fda8a75a0eff3084dbf3da491d75aff525c657c7c95ca3729ea9cbb946da2e137c0661
   languageName: node
   linkType: hard
 
@@ -2460,12 +2460,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/layout@npm:^11.63.0":
-  version: 11.63.0
-  resolution: "@carbon/layout@npm:11.63.0"
+"@carbon/layout@npm:^11.65.0":
+  version: 11.65.0
+  resolution: "@carbon/layout@npm:11.65.0"
   dependencies:
     "@ibm/telemetry-js": "npm:^1.5.0"
-  checksum: 10/4b7aa1e925340b2e91f91723b16245fb1d8ff742942f136ffcf504b65e5ef132445ea890668770a95028f5d2dce510e29c69762bb959b07c3ef16306f7aef8f3
+  checksum: 10/f94b24c7c2ca2045510fa3712250bedfdca33ab4b3623ba6f1f7626d9edf5483747a6036ea01550bc8860386a13dcd2d0ae658d2361797e9b56671537d2cb409
   languageName: node
   linkType: hard
 
@@ -2487,48 +2487,48 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/motion@npm:^11.57.0":
-  version: 11.57.0
-  resolution: "@carbon/motion@npm:11.57.0"
+"@carbon/motion@npm:^11.59.0":
+  version: 11.59.0
+  resolution: "@carbon/motion@npm:11.59.0"
   dependencies:
     "@ibm/telemetry-js": "npm:^1.5.0"
-  checksum: 10/561c50d68003ecb1e2336362b508cf6628530d8516fbe52e23b56c075e0298cc58636cb6975c66481a953b33e4efa14e7e222fd50d598f78f83b483801aa4077
+  checksum: 10/29348779e953f61f46b5550d4cd5959eb015eccf399f6527d9c496f00eb22e61ed4ec30b8be992617c3a7176b4e4e902d8d4f5d4cbec40a0eecdae46f2cdd8e4
   languageName: node
   linkType: hard
 
-"@carbon/pictograms-react@npm:^11.114.0":
-  version: 11.114.0
-  resolution: "@carbon/pictograms-react@npm:11.114.0"
+"@carbon/pictograms-react@npm:^11.116.0":
+  version: 11.116.0
+  resolution: "@carbon/pictograms-react@npm:11.116.0"
   dependencies:
-    "@carbon/icon-helpers": "npm:^10.85.0"
+    "@carbon/icon-helpers": "npm:^10.87.0"
     "@ibm/telemetry-js": "npm:^1.5.0"
     prop-types: "npm:^15.8.1"
   peerDependencies:
     react: ">=16"
-  checksum: 10/192d3e427dca2254a64bfa60d6d5c77ce1541c388206a6b562c7b435d171c038ab9a7ff531bb4b12f5e752eb020b42a0775ba3aeb9c8d069e1f19c36c7d0fe09
+  checksum: 10/40bff616f0f19c16c9c1063ad56f6d52c63fb253d16dd2592230d60db6b923cc013268b1a1d4d6e02f0ce39b838ec75816408117005f0010ef32d5da1c6b8e1e
   languageName: node
   linkType: hard
 
-"@carbon/react@npm:^1.121.0":
-  version: 1.121.0
-  resolution: "@carbon/react@npm:1.121.0"
+"@carbon/react@npm:^1.123.0":
+  version: 1.123.0
+  resolution: "@carbon/react@npm:1.123.0"
   dependencies:
     "@babel/runtime": "npm:^8.0.0"
     "@carbon/feature-flags": "npm:^1.12.0"
-    "@carbon/icons-react": "npm:^11.92.0"
-    "@carbon/layout": "npm:^11.63.0"
-    "@carbon/motion": "npm:^11.57.0"
-    "@carbon/styles": "npm:^1.120.0"
-    "@carbon/utilities": "npm:^0.30.0"
+    "@carbon/icons-react": "npm:^11.94.0"
+    "@carbon/layout": "npm:^11.65.0"
+    "@carbon/motion": "npm:^11.59.0"
+    "@carbon/styles": "npm:^1.122.0"
+    "@carbon/utilities": "npm:^0.32.0"
     "@floating-ui/react": "npm:^0.27.4"
     "@ibm/telemetry-js": "npm:^1.5.0"
     classnames: "npm:2.5.1"
     copy-to-clipboard: "npm:^4.0.0"
-    downshift: "npm:9.4.0"
+    downshift: "npm:9.5.1"
     es-toolkit: "npm:^1.27.0"
     flatpickr: "npm:4.6.13"
     invariant: "npm:^2.2.3"
-    motion: "npm:^13.0.0"
+    motion: "npm:^15.0.0"
     prop-types: "npm:^15.8.1"
     react-fast-compare: "npm:^3.2.2"
     tabbable: "npm:^6.2.0"
@@ -2540,7 +2540,7 @@ __metadata:
   peerDependenciesMeta:
     sass:
       optional: true
-  checksum: 10/9f487f2af4cc77308020b5574e1db07992e6ee13a3bf07c6da03cf8a01ec1bcbee134f61b5024b0026277178adcb6a2ebabc3c3ad6d8968af7c8b83ee39ad684
+  checksum: 10/6e90b6113abfab63d1fe09cccb9eb68d120a07cc6ae02bd84952efe821b9d15055a813b14ee2ad000993b809e1e8036c38ca2057c55d427285ff39e1d4f92813
   languageName: node
   linkType: hard
 
@@ -2568,20 +2568,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@carbon/styles@npm:^1.120.0":
-  version: 1.120.0
-  resolution: "@carbon/styles@npm:1.120.0"
+"@carbon/styles@npm:^1.122.0":
+  version: 1.122.0
+  resolution: "@carbon/styles@npm:1.122.0"
   dependencies:
-    "@carbon/colors": "npm:^11.62.0"
+    "@carbon/colors": "npm:^11.64.0"
     "@carbon/feature-flags": "npm:^1.12.0"
-    "@carbon/grid": "npm:^11.66.0"
-    "@carbon/layout": "npm:^11.63.0"
-    "@carbon/motion": "npm:^11.57.0"
-    "@carbon/themes": "npm:^11.86.0"
-    "@carbon/type": "npm:^11.71.0"
+    "@carbon/grid": "npm:^11.68.0"
+    "@carbon/layout": "npm:^11.65.0"
+    "@carbon/motion": "npm:^11.59.0"
+    "@carbon/themes": "npm:^11.88.0"
+    "@carbon/type": "npm:^11.73.0"
     "@ibm/plex": "npm:6.4.1"
     "@ibm/plex-mono": "npm:2.5.0"
-    "@ibm/plex-sans": "npm:1.1.0"
+    "@ibm/plex-sans": "npm:2.0.0"
     "@ibm/plex-sans-arabic": "npm:1.1.0"
     "@ibm/plex-sans-devanagari": "npm:1.1.0"
     "@ibm/plex-sans-hebrew": "npm:1.1.0"
@@ -2594,7 +2594,7 @@ __metadata:
   peerDependenciesMeta:
     sass:
       optional: true
-  checksum: 10/2bfba0d06cee138fb73e0dba24ccf666ba5c2ae2be218499743f7208b10e96042b74e63bb24251bd79a117b7e34bf5e00056f4d6b15aab654cf502816e6c7496
+  checksum: 10/990d38653349c89053610334ce535874458e4431ad00d0ada219967e0f8cb2b566509f12fb7c76b64a4423836ac2dc9397c0bf61087620301eb3704c8f76e92b
   languageName: node
   linkType: hard
 
@@ -2663,16 +2663,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/themes@npm:^11.86.0":
-  version: 11.86.0
-  resolution: "@carbon/themes@npm:11.86.0"
+"@carbon/themes@npm:^11.88.0":
+  version: 11.88.0
+  resolution: "@carbon/themes@npm:11.88.0"
   dependencies:
-    "@carbon/colors": "npm:^11.62.0"
-    "@carbon/layout": "npm:^11.63.0"
-    "@carbon/type": "npm:^11.71.0"
+    "@carbon/colors": "npm:^11.64.0"
+    "@carbon/layout": "npm:^11.65.0"
+    "@carbon/type": "npm:^11.73.0"
     "@ibm/telemetry-js": "npm:^1.5.0"
     color: "npm:^4.0.0"
-  checksum: 10/2416149996717ce7901a53eef44a72e3b56173c3411f6173714c2c9d1230efd291413b323cd836525cf0992c352d280f1ef75e19da52da5b23a0bb6fa47d9aee
+  checksum: 10/aadd6f10962b46641952b9e46da62f0d6ee4ec08eb95ff8fc1cd7e14ebfcc8556d83aac50229a0a60abfac9ad0223729c5ec6451daf1e614e92c5de70ebdb0d4
   languageName: node
   linkType: hard
 
@@ -2698,37 +2698,37 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/type@npm:^11.71.0":
-  version: 11.71.0
-  resolution: "@carbon/type@npm:11.71.0"
+"@carbon/type@npm:^11.73.0":
+  version: 11.73.0
+  resolution: "@carbon/type@npm:11.73.0"
   dependencies:
-    "@carbon/grid": "npm:^11.66.0"
-    "@carbon/layout": "npm:^11.63.0"
+    "@carbon/grid": "npm:^11.68.0"
+    "@carbon/layout": "npm:^11.65.0"
     "@ibm/telemetry-js": "npm:^1.5.0"
-  checksum: 10/7ee0ef1d1a4937ae546da9583d30b284b897097309f8a222ed4df09f3b98f8f3a2a33a2ccfca9a84e1265942b162c333226a104a1a6817ba2c63a68656612a59
+  checksum: 10/dda3239236fcb6af924c7d947bb692b0c7697bd09e227e579703473ae3d0b6c8df31bd31d74e0797b3388115e058a0b2eac1bcfa4dedb91aea412ddad6847107
   languageName: node
   linkType: hard
 
-"@carbon/utilities-react@npm:0.33.0":
-  version: 0.33.0
-  resolution: "@carbon/utilities-react@npm:0.33.0"
+"@carbon/utilities-react@npm:0.35.0":
+  version: 0.35.0
+  resolution: "@carbon/utilities-react@npm:0.35.0"
   dependencies:
-    "@carbon/utilities": "npm:^0.30.0"
+    "@carbon/utilities": "npm:^0.32.0"
     "@ibm/telemetry-js": "npm:^1.6.1"
   peerDependencies:
     react: ^16.8.6 || ^17.0.1 || ^18.2.0 || ^19.0.0
-  checksum: 10/1263cc4c1ac83b855a746184e9dd07706be47cc2353313e4023131429f9f3948c93cefe0eec226d2f8abe02204ecca021576d20f86ea399c2552c144af0d8e35
+  checksum: 10/21ff475d533012fbbf468b7af0353479eb36b17385becde19d4da169f85ec6c3e40fd03463b67689ef016d37b341cda8463120740d32abedce92a7c65059d1f4
   languageName: node
   linkType: hard
 
-"@carbon/utilities@npm:0.30.0, @carbon/utilities@npm:^0.30.0":
-  version: 0.30.0
-  resolution: "@carbon/utilities@npm:0.30.0"
+"@carbon/utilities@npm:0.32.0, @carbon/utilities@npm:^0.32.0":
+  version: 0.32.0
+  resolution: "@carbon/utilities@npm:0.32.0"
   dependencies:
     "@ibm/telemetry-js": "npm:^1.6.1"
     "@internationalized/number": "npm:^3.6.1"
     temporal-polyfill: "npm:^1.0.4"
-  checksum: 10/8bd23674239c618690d72c97d2014b5fe186d31294d3419cab846f59675d94f2f58f49cb8b8fda5fb167f018f040c88d1a85165d0d0f39795731cf6ce2bbb666
+  checksum: 10/6ed0074ca9a951401d620aacdfd17a9b9237c5d23bf7bfdc28f801a9990ab7147a7d8036ed6e04af1c684de65917d5ee400fc0eb33fd857108553afb3f300b41
   languageName: node
   linkType: hard
 
@@ -2741,14 +2741,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@carbon/web-components@npm:2.68.0":
-  version: 2.68.0
-  resolution: "@carbon/web-components@npm:2.68.0"
+"@carbon/web-components@npm:2.70.0":
+  version: 2.70.0
+  resolution: "@carbon/web-components@npm:2.70.0"
   dependencies:
     "@carbon/icon-helpers": "npm:10.47.0"
-    "@carbon/icons": "npm:^11.92.0"
-    "@carbon/styles": "npm:^1.120.0"
-    "@carbon/utilities": "npm:^0.30.0"
+    "@carbon/icons": "npm:^11.94.0"
+    "@carbon/styles": "npm:^1.122.0"
+    "@carbon/utilities": "npm:^0.32.0"
     "@floating-ui/dom": "npm:^1.6.3"
     "@ibm/telemetry-js": "npm:^1.10.2"
     "@lit/context": "npm:^1.1.3"
@@ -2758,7 +2758,7 @@ __metadata:
     tslib: "npm:^2.6.3"
   bin:
     create-prefixed-build: bin/create-prefixed-build.js
-  checksum: 10/bf92b5af84eb4f062bb80673c9e5575bc2313747837f39653b1827ede4383f3de6fa98de012e17de6aed57cbc5df53a009f740dc4b68c4a459088e13eef8a0ff
+  checksum: 10/464d0d3b6e159f2339b62b4735288f695dfa4dfbce81f32ad33a0e1500fe7b42a6730f08e8e839375b23fadf5ca2f52a386e484f5a86223ddcb2c446bb867894
   languageName: node
   linkType: hard
 
@@ -3610,6 +3610,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@csstools/css-calc@npm:^3.4.3":
+  version: 3.4.4
+  resolution: "@csstools/css-calc@npm:3.4.4"
+  peerDependencies:
+    "@csstools/css-parser-algorithms": ^4.0.3
+    "@csstools/css-tokenizer": ^4.0.3
+  checksum: 10/43fb1959b99cb115ead413dc5bb64016c3d4695b0473d1fd081487208682a23ffc2720cea5475f1ddae0fd06ade443bcd32cd19997a84fd2b0a256c593eb9001
+  languageName: node
+  linkType: hard
+
 "@csstools/css-color-parser@npm:^3.0.9":
   version: 3.1.0
   resolution: "@csstools/css-color-parser@npm:3.1.0"
@@ -3645,6 +3655,18 @@ __metadata:
   version: 1.0.28
   resolution: "@csstools/css-syntax-patches-for-csstree@npm:1.0.28"
   checksum: 10/b7b393a4285b2d91aec71ef714ebe356f6607d6358e025306eaf567bd7bbd201e3a5d1f0a8d3cd9063b3dd40bbdbfd6664b4c658c2bca45c4c1b122a54a0804e
+  languageName: node
+  linkType: hard
+
+"@csstools/css-syntax-patches-for-csstree@npm:^1.1.16":
+  version: 1.1.17
+  resolution: "@csstools/css-syntax-patches-for-csstree@npm:1.1.17"
+  peerDependencies:
+    css-tree: ^3.2.1
+  peerDependenciesMeta:
+    css-tree:
+      optional: true
+  checksum: 10/10103db42cbc5ddf15cf510b20162b3413fdf5eb5fa54b363a3b49e62470675bc82eb19aace2407d384a5f0cbff5da59b71e4ec83eb4a6eda82d73f9f8b67e46
   languageName: node
   linkType: hard
 
@@ -4691,6 +4713,15 @@ __metadata:
   dependencies:
     "@ibm/telemetry-js": "npm:^1.6.1"
   checksum: 10/065c244f5f741d60423bd714554365b323d551e8227861244d51e03c05bcd1808caa041f4909284120b3ab2bf4a5d4d0a54469013af4701b741875cf29a77b2d
+  languageName: node
+  linkType: hard
+
+"@ibm/plex-sans@npm:2.0.0":
+  version: 2.0.0
+  resolution: "@ibm/plex-sans@npm:2.0.0"
+  dependencies:
+    "@ibm/telemetry-js": "npm:^1.6.1"
+  checksum: 10/549963d69d7100152595dd3dcb83958a767a80a5a0b7595b6edbbf38c500af05792d2c6def602b2a0bb512c4fa59146d53ae37b6255f8e7c4857ec16e682acff
   languageName: node
   linkType: hard
 
@@ -14069,15 +14100,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.4.16":
-  version: 3.4.17
-  resolution: "dompurify@npm:3.4.17"
+"dompurify@npm:^3.5.1":
+  version: 3.5.3
+  resolution: "dompurify@npm:3.5.3"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10/ae03c068bd351d1201a24a9667cb302c65939f45a0c357edec8b84133108e19ac74f355c2d8b0f30baadadd7f0be2db300d269aa80d3ee15872712ca9ff4e1a8
+  checksum: 10/32ec8d834ccbf08b9f039f84b6a0f56dcc2db21f02de0eb6d131eb27ca2465ae07f56b3c3376b7fab9538e8c15c1e0cad38a1c55fb34c847c57914b70a1ec355
   languageName: node
   linkType: hard
 
@@ -14124,9 +14155,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"downshift@npm:9.4.0":
-  version: 9.4.0
-  resolution: "downshift@npm:9.4.0"
+"downshift@npm:9.5.1":
+  version: 9.5.1
+  resolution: "downshift@npm:9.5.1"
   dependencies:
     "@babel/runtime": "npm:^7.28.6"
     compute-scroll-into-view: "npm:^3.1.1"
@@ -14135,7 +14166,7 @@ __metadata:
     tslib: "npm:^2.8.1"
   peerDependencies:
     react: ">=16.12.0"
-  checksum: 10/5beb71bd0babf7c38b2bc3066f0e49851580d96062483e4e5663f14c6a630ca3768e1c25524e7b1c8ac2787830f82688ffbb61901062fdcb06591681806e691d
+  checksum: 10/0f9ec0614d8c278cc36d899a576f1c03cab07803c26d4893e044e00b360514b9fd0b642aceec518b0476bf7bdb057c4a3c75931dcc8c235cb311a3d15d559ff0
   languageName: node
   linkType: hard
 
@@ -15836,22 +15867,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:^13.1.1":
-  version: 13.1.1
-  resolution: "framer-motion@npm:13.1.1"
+"framer-motion@npm:15.1.0":
+  version: 15.1.0
+  resolution: "framer-motion@npm:15.1.0"
   dependencies:
-    motion-dom: "npm:^13.1.1"
-    motion-utils: "npm:^13.0.0"
-    tslib: "npm:^2.4.0"
+    motion-dom: "npm:15.1.0"
+    motion-utils: "npm:15.0.4"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
+    remix: ^3.1.0
   peerDependenciesMeta:
     react:
       optional: true
     react-dom:
       optional: true
-  checksum: 10/78904da047762834e69810660d1aa73c99f07d69097c80e07b3c8b5bbd6f1dbf488e243fe5a482705baf1608903096d494a3be7322ee4af0e979766ce3aae11f
+    remix:
+      optional: true
+  checksum: 10/97079e4e0b8e2a1289c3fcce1ff354de7ccc0491dcb5408a2d09094782180378377bc3d9ed35c53dfa1136616a2d43db07bc1a68aca10e405574e3d37cc4e2a6
   languageName: node
   linkType: hard
 
@@ -16853,13 +16886,13 @@ __metadata:
     "@babel/core": "npm:^7.29.6"
     "@babel/eslint-parser": "npm:^7.26.10"
     "@babel/preset-react": "npm:^7.26.3"
-    "@carbon/grid": "npm:^11.66.0"
-    "@carbon/layout": "npm:^11.63.0"
-    "@carbon/motion": "npm:^11.57.0"
-    "@carbon/pictograms-react": "npm:^11.114.0"
-    "@carbon/react": "npm:^1.121.0"
-    "@carbon/themes": "npm:^11.86.0"
-    "@carbon/type": "npm:^11.71.0"
+    "@carbon/grid": "npm:^11.68.0"
+    "@carbon/layout": "npm:^11.65.0"
+    "@carbon/motion": "npm:^11.59.0"
+    "@carbon/pictograms-react": "npm:^11.116.0"
+    "@carbon/react": "npm:^1.123.0"
+    "@carbon/themes": "npm:^11.88.0"
+    "@carbon/type": "npm:^11.73.0"
     "@commitlint/cli": "npm:^21.0.0"
     "@commitlint/config-conventional": "npm:^21.0.0"
     "@eslint/compat": "npm:^1.2.7"
@@ -16903,7 +16936,7 @@ __metadata:
     react-dom: "npm:^19.1.0"
     rimraf: "npm:^6.0.1"
     stylelint: "npm:^17.0.0"
-    stylelint-config-carbon: "npm:^1.26.0"
+    stylelint-config-carbon: "npm:^1.27.0"
     stylelint-plugin-carbon-tokens: "npm:^4.0.6"
     stylelint-use-logical: "npm:^2.1.2"
     typescript: "npm:^6.0.0"
@@ -21012,37 +21045,39 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:^13.1.1":
-  version: 13.1.1
-  resolution: "motion-dom@npm:13.1.1"
+"motion-dom@npm:15.1.0":
+  version: 15.1.0
+  resolution: "motion-dom@npm:15.1.0"
   dependencies:
-    motion-utils: "npm:^13.0.0"
-  checksum: 10/88f0d90946b292f94e0f964fb97540de64c0d648f3801295955da420608a529546be63214456dcb16420bc3e3fc8cb23e140a86f451933ac34fc0bf4e09397d3
+    motion-utils: "npm:15.0.4"
+  checksum: 10/6f2dfdeac8607b57897536c134dbbebe16435ee60adfcda9b3ee215bda67535cad517a90cda8a31b310732f5e85314ec0a0bfefad716ba2b24f2a9a16d5f1ae3
   languageName: node
   linkType: hard
 
-"motion-utils@npm:^13.0.0":
-  version: 13.0.0
-  resolution: "motion-utils@npm:13.0.0"
-  checksum: 10/ee6296263ed6fd16a46eced143446e9335facdf72d1922ecdcfb945fb498d3723e9c94f3036fed4cc3cda7fca59de9b2971c11496fdfb8511cefb70eb2ec2da3
+"motion-utils@npm:15.0.4":
+  version: 15.0.4
+  resolution: "motion-utils@npm:15.0.4"
+  checksum: 10/79375f4edbfcca9b7dd4c001357bd26c81b21cc1be6cbc793c5bc58e19ee262c14dafdf47212d6611f74f2a35b218b9ca3e33dcf8eaea2fd7511e7ec46805e2e
   languageName: node
   linkType: hard
 
-"motion@npm:^13.0.0":
-  version: 13.1.1
-  resolution: "motion@npm:13.1.1"
+"motion@npm:^15.0.0":
+  version: 15.1.0
+  resolution: "motion@npm:15.1.0"
   dependencies:
-    framer-motion: "npm:^13.1.1"
-    tslib: "npm:^2.4.0"
+    framer-motion: "npm:15.1.0"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
+    remix: ^3.1.0
   peerDependenciesMeta:
     react:
       optional: true
     react-dom:
       optional: true
-  checksum: 10/5bf9082926cea1bd65da6830d46bcd730b3ffc556181d2b28804ad7798c9ccf3c4b63a8dea6cf2e828726dff3bf222b5e7998094da2591d7d6ac9a160cf594e0
+    remix:
+      optional: true
+  checksum: 10/78bac2ba7e20c8a30e1e4daabd1905e4714433c8aecf05b2dde0e9c69b21a9ab8d82e2ccc3a3af4134784280ffedf46db9ea717b660845da4ab95c05aa923429
   languageName: node
   linkType: hard
 
@@ -21108,12 +21143,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nanoid@npm:^3.1.25, nanoid@npm:^3.3.16, nanoid@npm:^3.3.17":
+"nanoid@npm:^3.1.25, nanoid@npm:^3.3.16":
   version: 3.3.18
   resolution: "nanoid@npm:3.3.18"
   bin:
     nanoid: bin/nanoid.cjs
   checksum: 10/1b3b4fdac831b92b56d1dbe8b1e63a372432faf86ea383134e3b53141ef8108a60b7f84343b5cefecac9550bb74edf8164da93ea07d1c4f757039bc75d8a5d9e
+  languageName: node
+  linkType: hard
+
+"nanoid@npm:^3.3.20":
+  version: 3.3.20
+  resolution: "nanoid@npm:3.3.20"
+  bin:
+    nanoid: bin/nanoid.cjs
+  checksum: 10/b19641487fc25325189175226a4b9fcc8da39989c6a39fd35921802158d6b1725d59d8454a4e30643d2bb4837382cac11ee129417282678a67f8394b31c228d9
   languageName: node
   linkType: hard
 
@@ -22997,6 +23041,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"postcss-resolve-nested-selector@npm:^0.1.7":
+  version: 0.1.7
+  resolution: "postcss-resolve-nested-selector@npm:0.1.7"
+  checksum: 10/7d1e253d5292fc1f836ed3f3a47ca992ebd07640962521349f7181e4c304e2ddb7a86d1e2c1996710cdcb11e23a7a1d58575966e2b9a65fc198b27da9a3a0ed3
+  languageName: node
+  linkType: hard
+
 "postcss-safe-parser@npm:^7.0.1":
   version: 7.0.1
   resolution: "postcss-safe-parser@npm:7.0.1"
@@ -23025,12 +23076,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-sorting@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "postcss-sorting@npm:10.0.0"
+"postcss-selector-parser@npm:^7.2.1":
+  version: 7.2.1
+  resolution: "postcss-selector-parser@npm:7.2.1"
+  dependencies:
+    util-deprecate: "npm:^1.0.2"
+  checksum: 10/65a2f9d4c9189cab6ad14e973e801e54ae9b7a5ae8ff9744cea3a08d83ded0a9d07a85c452d0020a13b5345cba20223b3048fd4a593acea17b0a04edc3213e7d
+  languageName: node
+  linkType: hard
+
+"postcss-sorting@npm:^11.0.0":
+  version: 11.0.0
+  resolution: "postcss-sorting@npm:11.0.0"
   peerDependencies:
     postcss: ^8.4.20
-  checksum: 10/0d1c9fe60cb7c091ff7411d123303b2f874d435d191d759a78b377543da67a3316c27caa4c2ee0d6a1972e46317c12a3a604b5456e174fa35e1ca11966248010
+  checksum: 10/e74510bfc112a76ac4db7697ceac0e66949bf12d16db899dc9f81250f6611a56a65a8a42e821a0200e6140b074e56ee034a63f840860cf404d2f273cc14b9cee
   languageName: node
   linkType: hard
 
@@ -23072,14 +23132,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.8":
-  version: 8.5.26
-  resolution: "postcss@npm:8.5.26"
+"postcss@npm:^8.5.33":
+  version: 8.5.35
+  resolution: "postcss@npm:8.5.35"
   dependencies:
-    nanoid: "npm:^3.3.17"
+    nanoid: "npm:^3.3.20"
     picocolors: "npm:^1.1.1"
-    source-map-js: "npm:^1.2.1"
-  checksum: 10/842a624f822f77cb37264cc24f0cf97c0a69dd8d6f7b4a6d76b5a8dc95355899dd044f33a2d4e890da858293de570fce18dff453f3b629ff14cac67a3591895a
+    source-map-js: "npm:^1.3.0"
+  checksum: 10/805eb45fd74ef3382441bf5a527072126178fd3350c512c24da271b72fb29b862e2b96fd58fa06effd6c85726bdc96a2103b8830d4aecad0e9efd3277e18a722
   languageName: node
   linkType: hard
 
@@ -25390,23 +25450,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-config-carbon@npm:^1.26.0":
-  version: 1.26.0
-  resolution: "stylelint-config-carbon@npm:1.26.0"
+"stylelint-config-carbon@npm:^1.27.0":
+  version: 1.27.0
+  resolution: "stylelint-config-carbon@npm:1.27.0"
   dependencies:
     "@double-great/stylelint-a11y": "npm:^3.4.10"
     stylelint-config-idiomatic-order: "npm:^10.0.0"
     stylelint-config-prettier: "npm:^9.0.3"
-    stylelint-config-standard: "npm:^36.0.0"
-    stylelint-config-standard-scss: "npm:^17.0.0"
+    stylelint-config-standard: "npm:^41.1.0"
+    stylelint-config-standard-scss: "npm:^18.0.0"
     stylelint-no-unsupported-browser-features: "npm:^8.0.4"
-    stylelint-order: "npm:^8.0.0"
+    stylelint-order: "npm:^9.0.0"
     stylelint-prettier: "npm:^5.0.0"
     stylelint-scss: "npm:^7.0.0"
-    stylelint-use-logical: "npm:^2.1.0"
+    stylelint-use-logical: "npm:^3.0.0"
   peerDependencies:
-    stylelint: ^17.0.0
-  checksum: 10/51bfa25fb9ae49b7accd4b6ee89cb8fff76b7357d45d62bcd7eaecb9097839a68c3a67f36828e66e270e0b33c25cf74ae261434f7ce6a8752c35d3704a91611d
+    stylelint: ^18.0.0
+  checksum: 10/e2f0401654bb7b27755f117f0009eb4dd1a87f70cf5142605f1848b485a09d896c2d077338e6a68bf4c3119f2ff145bf9b56a301e7ffcc0302f6a6bc5a847bb7
   languageName: node
   linkType: hard
 
@@ -25433,76 +25493,56 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-config-recommended-scss@npm:^17.0.0":
-  version: 17.0.1
-  resolution: "stylelint-config-recommended-scss@npm:17.0.1"
+"stylelint-config-recommended-scss@npm:^18.0.0":
+  version: 18.0.0
+  resolution: "stylelint-config-recommended-scss@npm:18.0.0"
   dependencies:
     postcss-scss: "npm:^4.0.9"
-    stylelint-config-recommended: "npm:^18.0.0"
-    stylelint-scss: "npm:^7.0.0"
+    stylelint-config-recommended: "npm:^19.0.0"
+    stylelint-scss: "npm:^7.5.0"
   peerDependencies:
     postcss: ^8.3.3
-    stylelint: ^17.0.0
+    stylelint: ^18.0.0
   peerDependenciesMeta:
     postcss:
       optional: true
-  checksum: 10/633b07237649be61f6edd1f17f48d1ec797f3b0a763f06af97d38a8b6161cb2a4542c460b0e734a957d57ca7ab9d4a522ab1347b0522e64611ff4a7f28333ec8
+  checksum: 10/a3a4cad8fe5aee10cf49c182979f1824305e42916be21fee4b129c7fd09a94408ba5e105105f7e2bf54cc132d92dabbe5111c5e53987e9450f33c5f7d0d9c87b
   languageName: node
   linkType: hard
 
-"stylelint-config-recommended@npm:^14.0.1":
-  version: 14.0.1
-  resolution: "stylelint-config-recommended@npm:14.0.1"
+"stylelint-config-recommended@npm:^19.0.0":
+  version: 19.1.0
+  resolution: "stylelint-config-recommended@npm:19.1.0"
   peerDependencies:
-    stylelint: ^16.1.0
-  checksum: 10/93c3fe920902abfd3f4130173876bb633230c910a3b293f5b74a0ea9c4427d197d7ade28dd62718246264f22f1e012899d0160a0176da723d14680d73876d701
+    stylelint: ^18.0.0
+  checksum: 10/e90d837e739195d37a139a6f558f024941423818c7411efe54db2a33caa9e76983e9cafbd253d5373503e2c8ac366b24181e6dde73baf9e9355801ceb4cf329d
   languageName: node
   linkType: hard
 
-"stylelint-config-recommended@npm:^18.0.0":
+"stylelint-config-standard-scss@npm:^18.0.0":
   version: 18.0.0
-  resolution: "stylelint-config-recommended@npm:18.0.0"
-  peerDependencies:
-    stylelint: ^17.0.0
-  checksum: 10/7fadaca52bcd4522f5c053fc0b3722f4ade02682bcac26055b7814e9ba99bd7cef6b82c166e6d7ad8cbe1d27d9da2736f48b644a270fa51d93f8255a63e92fcc
-  languageName: node
-  linkType: hard
-
-"stylelint-config-standard-scss@npm:^17.0.0":
-  version: 17.0.0
-  resolution: "stylelint-config-standard-scss@npm:17.0.0"
+  resolution: "stylelint-config-standard-scss@npm:18.0.0"
   dependencies:
-    stylelint-config-recommended-scss: "npm:^17.0.0"
-    stylelint-config-standard: "npm:^40.0.0"
+    stylelint-config-recommended-scss: "npm:^18.0.0"
+    stylelint-config-standard: "npm:^41.0.0"
   peerDependencies:
     postcss: ^8.3.3
-    stylelint: ^17.0.0
+    stylelint: ^18.0.0
   peerDependenciesMeta:
     postcss:
       optional: true
-  checksum: 10/0d8ab178f3b19923c3f4c5f2306ed16641a9d3a73422f346c8364188ef537790a4222b8fcefbb9cd04187246a011e7bd4d8cedf8dced9694dcfef49ba4747510
+  checksum: 10/d0f3c71ec64e23ecc64cafef33b74dc8c75fba2ee69954683c3ef2d35a51a418fab838a13f4aa66e07df930a03f83854c914d4c39024d45bd33a420a7feeddac
   languageName: node
   linkType: hard
 
-"stylelint-config-standard@npm:^36.0.0":
-  version: 36.0.1
-  resolution: "stylelint-config-standard@npm:36.0.1"
+"stylelint-config-standard@npm:^41.0.0, stylelint-config-standard@npm:^41.1.0":
+  version: 41.1.0
+  resolution: "stylelint-config-standard@npm:41.1.0"
   dependencies:
-    stylelint-config-recommended: "npm:^14.0.1"
+    stylelint-config-recommended: "npm:^19.0.0"
   peerDependencies:
-    stylelint: ^16.1.0
-  checksum: 10/50b8fb396f1cb8cb3539aa97187eb8c2a4b2858c897374faa726837a809dae7c686cb5dc32528c9698745d4e97af1fe9035a04a5a8cb220bd6b1530795437013
-  languageName: node
-  linkType: hard
-
-"stylelint-config-standard@npm:^40.0.0":
-  version: 40.0.0
-  resolution: "stylelint-config-standard@npm:40.0.0"
-  dependencies:
-    stylelint-config-recommended: "npm:^18.0.0"
-  peerDependencies:
-    stylelint: ^17.0.0
-  checksum: 10/837a4443ff109591e46aa195a342a569e17459947e3e14984a5da05a01291fbaceb16747f7b4a2ce7bf9c83159bbaab9d6d757fdc4b4d32bb7bb2d91d5261cdf
+    stylelint: ^18.0.0
+  checksum: 10/0a798b4a11f5a2ea6c2379bd959abc590ec77efe0d6d503e003bb4fff6ee7f53034ac7c8fb6a679dcf77ef95ecf845b7500d556bdf3ee9e73c7b04f923d74671
   languageName: node
   linkType: hard
 
@@ -25530,15 +25570,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-order@npm:^8.0.0":
-  version: 8.1.1
-  resolution: "stylelint-order@npm:8.1.1"
+"stylelint-order@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "stylelint-order@npm:9.0.0"
   dependencies:
-    postcss: "npm:^8.5.8"
-    postcss-sorting: "npm:^10.0.0"
+    postcss: "npm:^8.5.33"
+    postcss-sorting: "npm:^11.0.0"
   peerDependencies:
-    stylelint: ^16.18.0 || ^17.0.0
-  checksum: 10/abe08a7037e68253a524a718f78a11e9ae181093e5c2578743352e22c3873f9177f4cbadccec8d6208adc0a648b27c63ca769d80e6c3758a99a4c494182cb2dc
+    stylelint: ^16.18.0 || ^17.0.0 || ^18.0.0
+  checksum: 10/df8984d7f89d72ce28d3803123d4c27f142ec6c45fa520e3849f60bf62988cbe904e696bde3ea22650336c0e907529911ce65a792086d133f3aef8a3a9d4475d
   languageName: node
   linkType: hard
 
@@ -25592,12 +25632,42 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-use-logical@npm:^2.1.0, stylelint-use-logical@npm:^2.1.2":
+"stylelint-scss@npm:^7.5.0":
+  version: 7.6.1
+  resolution: "stylelint-scss@npm:7.6.1"
+  dependencies:
+    "@csstools/css-calc": "npm:^3.4.3"
+    "@csstools/css-parser-algorithms": "npm:^4.0.0"
+    "@csstools/css-syntax-patches-for-csstree": "npm:^1.1.16"
+    "@csstools/css-tokenizer": "npm:^4.0.0"
+    css-tree: "npm:^3.2.1"
+    is-plain-object: "npm:^5.1.0"
+    known-css-properties: "npm:^0.37.0"
+    postcss-media-query-parser: "npm:^0.2.3"
+    postcss-resolve-nested-selector: "npm:^0.1.7"
+    postcss-selector-parser: "npm:^7.2.1"
+    postcss-value-parser: "npm:^4.2.0"
+  peerDependencies:
+    stylelint: ^16.8.2 || ^17.0.0 || ^18.0.0
+  checksum: 10/1df00dd24f6e4c8481bfeede3498a310fb5949216f270b47b067fbe90f6ac83d3007ed55ef849be3fedb68a7351417c83afb9ee8872ea4dac5e798ace9a41bb8
+  languageName: node
+  linkType: hard
+
+"stylelint-use-logical@npm:^2.1.2":
   version: 2.1.2
   resolution: "stylelint-use-logical@npm:2.1.2"
   peerDependencies:
     stylelint: ">= 11 < 17"
   checksum: 10/8e96ffa0858d4863de9bf20164c7d7177793a35cad604ff762948ceccfef26227cccb59263237fb08e069bfcdc3f4eab7b726c3e9557bac810e37490b3ea2bf5
+  languageName: node
+  linkType: hard
+
+"stylelint-use-logical@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "stylelint-use-logical@npm:3.0.0"
+  peerDependencies:
+    stylelint: "> 18"
+  checksum: 10/d66a1c5572707b93f128e8d58c043f4791df262ccea3a847579189068fd461d372cb59e319fe4fabaa5f14743f74e7ac8201fd258e64af0f06ba7ae39e28ab96
   languageName: node
   linkType: hard
 

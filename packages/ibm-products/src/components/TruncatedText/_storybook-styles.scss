@@ -12,3 +12,8 @@
   inline-size: 100%;
   max-inline-size: 900px;
 }
+
+.sbdocs-preview.truncated-text-stories__preview,
+.truncated-text-stories__preview .docs-story {
+  overflow: visible;
+}
